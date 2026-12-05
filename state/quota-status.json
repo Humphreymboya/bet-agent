@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "scans": 30,
+  "scans": 36,
   "bets": 0,
-  "quota_remaining": 284,
-  "last_scan": "2026-12-05T01:59:21Z",
+  "quota_remaining": 236,
+  "last_scan": "2026-12-05T13:01:06Z",
   "last_result": {
     "ok": false,
-    "message": "best available combo has -0.6% EV, below the 2.0% threshold",
+    "message": "execution failed: Locator.click: Timeout 2000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-test-id=\\\"stake-input\\\"], #stake, input[inputmode=\\\"decimal\\\"], input[name*=\\\"stake\\\" i], input[data-testid*=\\\"stake\\\"]\").first\n    - locator resolved to <input min=\"1\" id=\"stake\" step=\"0.01\" name=\"sta",
     "status": ""
   }
 }
