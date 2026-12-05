@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-04T13:47:37Z",
+  "at": "2026-12-05T02:44:11Z",
   "event": "shift_end",
   "summary": {
     "scans": 6,
     "bets": 0,
     "failures": 0,
-    "quota": "332"
+    "quota": "284"
   },
   "state": {
     "month": "2026-12",
-    "scans": 24,
+    "scans": 30,
     "bets": 0,
-    "quota_remaining": 332,
-    "last_scan": "2026-12-04T13:02:48Z",
+    "quota_remaining": 284,
+    "last_scan": "2026-12-05T01:59:21Z",
     "last_result": {
       "ok": false,
-      "message": "best available combo has -1.0% EV, below the 2.0% threshold",
+      "message": "best available combo has -0.6% EV, below the 2.0% threshold",
       "status": ""
     }
   }
