@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T14:18:28Z",
+  "at": "2026-12-08T08:03:10Z",
   "event": "shift_end",
   "summary": {
     "scans": 3,
@@ -9,13 +9,13 @@
   },
   "state": {
     "month": "2026-12",
-    "scans": 53,
+    "scans": 56,
     "bets": 0,
     "quota_remaining": 124,
-    "last_scan": "2026-12-07T12:33:31Z",
+    "last_scan": "2026-12-08T06:18:12Z",
     "last_result": {
       "ok": false,
-      "message": "no combination of legs landed in the odds band with enough probability",
+      "message": "best available combo has -3.9% EV, below the 2.0% threshold",
       "status": ""
     }
   }
