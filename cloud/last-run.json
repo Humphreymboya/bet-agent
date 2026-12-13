@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-12T15:30:03Z",
+  "at": "2026-12-13T10:25:39Z",
   "event": "shift_end",
   "summary": {
-    "scans": 2,
+    "scans": 0,
     "bets": 0,
     "failures": 0,
-    "quota": "20"
+    "quota": null
   },
   "state": {
     "month": "2026-12",
