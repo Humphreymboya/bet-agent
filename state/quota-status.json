@@ -1,12 +1,12 @@
 {
   "month": "2027-01",
-  "scans": 8,
+  "scans": 14,
   "bets": 0,
-  "quota_remaining": 452,
-  "last_scan": "2027-01-01T12:17:05Z",
+  "quota_remaining": 416,
+  "last_scan": "2027-01-02T01:01:46Z",
   "last_result": {
     "ok": false,
-    "message": "best available combo has -1.1% EV, below the 2.0% threshold",
+    "message": "best available combo has -0.0% EV, below the 2.0% threshold",
     "status": ""
   }
 }
